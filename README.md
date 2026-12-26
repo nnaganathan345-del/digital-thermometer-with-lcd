@@ -68,3 +68,6 @@ Intern Details
 Simulation Platform
 
 Wokwi Online Simulator
+## Wokwi Simulation Link
+
+[Click here to view the Digital Thermometer with LCD Simulation] (https://share.google/bxs7hDwOFOz7B0JAR)
